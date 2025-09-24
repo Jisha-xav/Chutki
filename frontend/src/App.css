@@ -1,0 +1,39 @@
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.App-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.App-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ef9a9a;
+}
+
+.loading-message {
+  text-align: center;
+  padding: 1rem;
+}
+
+.loading-message p {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
