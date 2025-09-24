@@ -51,7 +51,7 @@ PGPORT=5432
    ```
    cd backend
    npm install
-   npm start
+   npm run dev or npm start
    ```
    The backend API will run on http://localhost:3001
 
@@ -62,24 +62,29 @@ PGPORT=5432
 
 1. Open the frontend application in your browser
 2. Upload a text file containing food menu information
+   Format should be-
+   Name: SOME_NAME
+   Description: SOME_DESCRIPTION
+   Price: SOME_PRICE
+   Category: SOME_CATEGORY
 3. The application will process the file and display the extracted menu items
 
 ## Design & Architecture Decisions
 
 ### Frontend
-- **Next.js & React**: Provides a responsive and interactive user interface
-- **TypeScript**: Adds type safety to prevent runtime errors
-- **Component-Based Architecture**: Modular design for better maintainability
+- **Next.js & React**
+- **TypeScript**
+- **Component-Based Architecture**
 
 ### Backend
-- **Express.js**: Lightweight server framework for handling API requests
-- **Multer**: Middleware for handling file uploads
-- **Gemini 2.5 Flash**: Latest AI model from Google for accurate text extraction
+- **Express.js**
+- **Multer**
+- **Gemini 2.5 Flash**
 
 ### Database
-- **PostgreSQL**: Reliable relational database for structured data storage
-- **Connection Pooling**: Efficient database connection management
-- **Structured Schema**: Organized tables for menu items and extraction metadata
+- **PostgreSQL**
+- **Connection Pooling**
+- **Structured Schema**
 
 ## Assumptions & Limitations
 
@@ -90,9 +95,7 @@ PGPORT=5432
 
 ### Limitations
 - Currently only supports .txt file format
-- Menu extraction accuracy depends on the quality of the input text
-- Limited to English language menu items
-- No authentication system implemented
+- Menu extraction accuracy depends on the quality of the input text in the given format above
 - Database operations may fail if PostgreSQL is not properly configured
 
 ## Technologies Used
@@ -101,11 +104,3 @@ PGPORT=5432
 - **Backend**: Express.js, Node.js
 - **Database**: PostgreSQL
 - **AI**: Google Gemini 2.5 Flash API
-
-## Future Improvements
-
-- Support for additional file formats (PDF, images)
-- Multi-language support
-- User authentication
-- Enhanced error handling
-- Improved UI for displaying extracted menu items

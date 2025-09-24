@@ -1,6 +1,3 @@
-node_modules
-package-lock.json
-
 frontend/.next
 frontend/node_modules
 frontent/package-lock.json
